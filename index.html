@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <script src="script.js"></script>
+   
+
+   <style>
+  
+   #result{
+    display: flex;
+    text-align: right;
+    width: 451px;
+    height: 50px;
+    font-size:50px;
+    margin-left: 10px;
+    border-radius: 5px;
+   }
+   button{
+    width: 80px;
+    height: 80px;
+    font-size: xx-large;
+    margin-left: 10px;
+    border-radius: 5px;
+    background-color:#FDFbd4;
+   }
+body{
+    display: flex;
+   justify-content: center;
+    margin-top: 50px;
+    background-color: rgb(233, 233, 198);
+}
+h1{
+    text-align: center;
+}
+.main{
+    width: 475px;
+    height: 560px;
+    margin-top: 40px;
+    border-radius: 5px;
+    border: 50px;
+    border-color: black;
+    box-shadow: 50px;
+    background-color: rgb(245, 201, 148);
+}
+   </style>
+
+</head>
+
+<body>
+    <div class="main">
+          <h1>Calculator</h1>
+    <input id="result" type="text" placeholder="0"><br>
+    <button type="button" onclick="displaynumber(7)">7</button>
+    <button type="button" onclick="displaynumber(8)">8</button>
+    <button type="button" onclick="displaynumber(9)">9</button>
+    <button type="button" onclick="displaynumber('*')">x</button>
+    <button type="button" onclick="lastdigit()">C</button><br><br>
+
+    <button type="button" onclick="displaynumber(4)">4</button>
+    <button type="button" onclick="displaynumber(5)">5</button>
+    <button type="button" onclick="displaynumber(6)">6</button>
+    <button type="button" onclick="displaynumber('-')">-</button>
+     <button type="button" onclick="cleartext()">AC</button><br><br>
+
+    <button type="button" onclick="displaynumber(1)">1</button>
+    <button type="button" onclick="displaynumber(2)">2</button>
+    <button type="button" onclick="displaynumber(3)">3</button>
+    <button type="button" onclick="displaynumber('+')">+</button>
+    <button type="button" onclick="displaynumber('%')">%</button><br><br>
+
+
+ <button type="button" onclick="displaynumber('0')">0</button>
+    <button type="button" onclick="displaynumber('00')">00</button>
+     <button type="button" onclick="displaynumber('.')">.</button>
+    <button type="button" onclick="displaynumber('/')">/</button>
+   
+    <button type="button" onclick="cal()">=</button><br><br>
+    </div>
+   
+</body>
+</html>
